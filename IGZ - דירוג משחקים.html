@@ -41,6 +41,22 @@ body.intro header .logo{visibility:hidden}
 .ghost{position:fixed;z-index:9;pointer-events:none;transform:translate(-50%,-50%) scale(1.1);opacity:.9;color:#fff}
 .reset{justify-self:center;background:none;border:1px solid #6d4d8f;color:#bda6d8;border-radius:8px;padding:6px 14px;font:inherit;font-size:.8rem;cursor:pointer}
 @media(max-width:560px){.label{width:120px}.label b{font-size:1.1rem}.label span{font-size:.72rem}.game,.game img{width:84px}.game img{height:63px}}
+
+/* Compact tier rows: show every rank while keeping game covers visible */
+.tier .label{width:160px;padding:8px 8px}
+.tier .label b{font-size:1.25rem}
+.tier .label span{font-size:.76rem;margin-top:3px}
+.tier .games{min-height:78px;gap:6px;padding:6px}
+.tier .game{width:88px;font-size:.7rem}
+.tier .game img{width:88px;height:66px}
+@media(max-width:560px){
+  .tier .label{width:104px;padding:6px 5px}
+  .tier .label b{font-size:1rem}
+  .tier .label span{font-size:.68rem}
+  .tier .games{min-height:68px;gap:5px;padding:5px}
+  .tier .game{width:70px;font-size:.64rem}
+  .tier .game img{width:70px;height:52px}
+}
 </style>
 </head>
 <body class="intro">
